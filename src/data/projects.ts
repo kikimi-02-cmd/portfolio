@@ -8,11 +8,28 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    name: "HonneX",
-    description: "コトバに悩む人のためのコミュニケーションアプリ。",
-    url: "https://honnex.app",
-    noteUrl: "https://note.com/honnex",
-    tags: ["Web", "Communication"],
+    name: "Door in the Drift",
+    description: "吹雪の小屋で扉を開け閉めして、動物たちを迎え入れる 1 ボタンのゲーム。",
+    url: "https://kikimi02.itch.io/door-in-the-drift",
+    tags: ["Web", "Game"],
+  },
+  {
+    name: "Updraft Relay",
+    description: "1 ボタンで遊ぶ、空のミニゲーム。",
+    url: "https://kikimi-02-cmd.github.io/updraft-relay/",
+    tags: ["Web", "Game"],
+  },
+  {
+    name: "家計簿の自動仕分け",
+    description: "Google スプレッドシートの家計簿を自動で仕分けするアドオン。",
+    url: "https://workspace.google.com/marketplace/app/%e5%ae%b6%e8%a8%88%e7%b0%bf%e3%81%ae%e8%87%aa%e5%8b%95%e4%bb%95%e5%88%86%e3%81%91/296912741787",
+    tags: ["Google Sheets", "Tool"],
+  },
+  {
+    name: "家計の計算機",
+    description: "暮らしのお金を計算する無料ツール集。",
+    url: "https://seo-factory-phi.vercel.app/tools",
+    tags: ["Web", "Tool"],
   },
   {
     name: "ポケモジ",
